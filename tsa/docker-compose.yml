@@ -1,0 +1,17 @@
+services:
+  rabbitmq:
+    image: rabbitmq:4-management
+    container_name: tsa-rabbitmq
+    hostname: tsa-rabbitmq
+    ports:
+      - "5672:5672"     # AMQP port — Python connects here
+      - "15672:15672"   # Management UI — browser connects here
+    environment:
+      RABBITMQ_DEFAULT_USER: tsa_user
+      RABBITMQ_DEFAULT_PASS: tsa_pass_123
+    volumes:
+      - rabbitmq_data:/var/lib/rabbitmq
+    restart: unless-stopped
+
+volumes:
+  rabbitmq_data:

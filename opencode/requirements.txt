@@ -1,0 +1,5 @@
+requests==2.34.2
+beautifulsoup4==4.12.3
+snowflake-connector-python==4.7.5
+keyring==25.7.0
+keyrings.alt==5.0.2

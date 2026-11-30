@@ -1,0 +1,9 @@
+requests==2.34.2
+beautifulsoup4==4.15.0
+playwright==1.63.0
+snowflake-connector-python[secure-local-storage,pandas]==4.7.5
+pika==1.4.4
+pandas==2.3.3
+keyring==25.7.0
+keyrings.alt==5.0.2
+pywin32==312

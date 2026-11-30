@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "name": "Satya",
+        "department": "IT"
+    },
+    {
+        "id": 2,
+        "name": "Rahul",
+        "department": "HR"
+    },
+    {
+        "name": "Anjali",
+        "department": "Finance",
+        "id": 4
+    }
+]

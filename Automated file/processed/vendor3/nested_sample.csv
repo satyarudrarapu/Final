@@ -1,0 +1,4 @@
+id,name,age,address,orders,metadata
+1,Alice,28,"{""street"": ""123 Main St"", ""city"": ""Hyderabad"", ""state"": ""Telangana"", ""zip"": ""500001""}","[{""order_id"": 101, ""amount"": 250.75}, {""order_id"": 102, ""amount"": 99.5}]","{""signup_date"": ""2026-01-15"", ""premium"": true}"
+2,Bob,35,"{""street"": ""45 Lake View"", ""city"": ""Bengaluru"", ""state"": ""Karnataka"", ""zip"": ""560001""}","[{""order_id"": 201, ""amount"": 500.0}]","{""signup_date"": ""2025-10-05"", ""premium"": false}"
+3,Charlie,30,"{""street"": ""78 Beach Road"", ""city"": ""Chennai"", ""state"": ""Tamil Nadu"", ""zip"": ""600001""}",[],"{""signup_date"": ""2024-08-20"", ""premium"": true}"

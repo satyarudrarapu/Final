@@ -1,0 +1,55 @@
+{
+    "database": {
+        "host"     : "localhost",
+        "user"     : "root",
+        "password" : "Satya@123",
+        "database" : "file_ingestion_db"
+    },
+
+    "feeds": [
+        {
+            "name"                 : "vendor1",
+            "input_folder"         : "input_files/vendor1",
+            "processed_folder"     : "processed/vendor1",
+            "file_type"            : ".json",
+            "load_mode"            : "append",
+            "primary_keys"         : [],
+            "table_name_mode"      : "filename",
+            "auto_schema_evolution": true,
+            "scan_interval"        : 10
+        },
+        {
+            "name"                 : "vendor2",
+            "input_folder"         : "input_files/vendor2",
+            "processed_folder"     : "processed/vendor2",
+            "file_type"            : ".parquet",
+            "load_mode"            : "overwrite",
+            "primary_keys"         : [],
+            "table_name_mode"      : "filename",
+            "auto_schema_evolution": true,
+            "scan_interval"        : 15
+        },
+        {
+            "name"                 : "vendor3",
+            "input_folder"         : "input_files/vendor3",
+            "processed_folder"     : "processed/vendor3",
+            "file_type"            : ".csv",
+            "load_mode"            : "merge",
+            "primary_keys"         : [],
+            "table_name_mode"      : "filename",
+            "auto_schema_evolution": true,
+            "scan_interval"        : 20
+        },
+        {
+            "name"                 : "vendor4",
+            "input_folder"         : "input_files/vendor4",
+            "processed_folder"     : "processed/vendor4",
+            "file_type"            : ".xls",
+            "load_mode"            : "append",
+            "primary_keys"         : [],
+            "table_name_mode"      : "filename",
+            "auto_schema_evolution": true,
+            "scan_interval"        : 25
+        }
+    ]
+}
