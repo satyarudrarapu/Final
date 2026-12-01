@@ -19,3 +19,4 @@ published_dates.txt
 *.pem
 *.key
 .env
+config.json
